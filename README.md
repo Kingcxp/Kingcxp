@@ -62,48 +62,46 @@ Sunday                   762 commits         ██████░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   32 mins             ███████████░░░░░░░░░░░░░░   45.19 % 
-Markdown                 17 mins             ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
-Bash                     14 mins             █████░░░░░░░░░░░░░░░░░░░░   20.19 % 
-Other                    7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+Markdown                 17 mins             ███████████░░░░░░░░░░░░░░   43.56 % 
+Bash                     14 mins             █████████░░░░░░░░░░░░░░░░   36.84 % 
+Other                    7 mins              █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 
 🔥 Editors: 
-VS Code                  37 mins             █████████████░░░░░░░░░░░░   51.90 % 
-Codex Vscode             34 mins             ████████████░░░░░░░░░░░░░   48.10 % 
+VS Code                  37 mins             ████████████████████████░   94.70 % 
+Codex Vscode             2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.30 % 
 
 🐱‍💻 Projects: 
-MatQuery                 32 mins             ███████████░░░░░░░░░░░░░░   45.19 % 
-wo                       25 mins             █████████░░░░░░░░░░░░░░░░   36.01 % 
-neco                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-exfil                    5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-NMOEcosystem             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+wo                       25 mins             ████████████████░░░░░░░░░   65.71 % 
+neco                     7 mins              █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+exfil                    5 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+NMOEcosystem             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 % 
 
 💻 Operating System: 
-Windows                  1 hr 3 mins         ██████████████████████░░░   89.26 % 
-Linux                    7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
+Windows                  31 mins             ████████████████████░░░░░   80.40 % 
+Linux                    7 mins              █████░░░░░░░░░░░░░░░░░░░░   19.60 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 3 mins (89.26%)
+⏱ AI Coding Time: 31 mins (80.4%)
 
-✍️ 542 lines written by AI, 581 lines written by hand (48.26% AI-written)
+✍️ 44 lines written by AI, 581 lines written by hand (7.04% AI-written)
 
-🔤 2,662,574 Input Tokens, 174,393 Output Tokens
+🔤 901,309 Input Tokens, 30,959 Output Tokens
 
-💵 $12.83 Estimated AI Cost This Week
+💵 $4.79 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 10 AI Prompts
+🧠 2 AI Sessions, 7 AI Prompts
 
-GPT                      542 lines           █████████████████████████   100.00 % 
+GPT                      44 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 48.26% of written lines came from AI
-📝 Concise Prompter — average 61 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 51.74% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 7.04% of written lines came from AI
+📝 Concise Prompter — average 43 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 92.96% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -123,7 +121,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 29/11/2026 01:00:52 UTC
+ Last Updated on 30/11/2026 01:47:07 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
