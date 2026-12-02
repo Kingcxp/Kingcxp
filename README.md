@@ -17,9 +17,9 @@
 
 **Here are my GitHub stats: 👇**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C863%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C873%20hrs%2024%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-711%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-719%20hrs%2022%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -38,21 +38,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                435 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-🌆 Daytime                1178 commits        ████████░░░░░░░░░░░░░░░░░   33.62 % 
-🌃 Evening                990 commits         ███████░░░░░░░░░░░░░░░░░░   28.25 % 
-🌙 Night                  901 commits         ██████░░░░░░░░░░░░░░░░░░░   25.71 % 
+🌞 Morning                435 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+🌆 Daytime                1182 commits        ████████░░░░░░░░░░░░░░░░░   33.69 % 
+🌃 Evening                990 commits         ███████░░░░░░░░░░░░░░░░░░   28.22 % 
+🌙 Night                  901 commits         ██████░░░░░░░░░░░░░░░░░░░   25.68 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   617 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
-Tuesday                  357 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
-Wednesday                438 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Thursday                 421 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.01 % 
-Friday                   363 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
-Saturday                 546 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.58 % 
-Sunday                   762 commits         █████░░░░░░░░░░░░░░░░░░░░   21.75 % 
+Monday                   617 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.59 % 
+Tuesday                  357 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
+Wednesday                442 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
+Thursday                 421 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Friday                   363 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.35 % 
+Saturday                 546 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
+Sunday                   762 commits         █████░░░░░░░░░░░░░░░░░░░░   21.72 % 
 ```
 
 
@@ -62,48 +62,47 @@ Sunday                   762 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C#                       3 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   28.61 % 
-Markdown                 3 hrs 46 mins       ███████░░░░░░░░░░░░░░░░░░   27.14 % 
-Python                   1 hr 10 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
-PowerShell               1 hr 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-XML                      1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+C#                       4 hrs 22 mins       ████████░░░░░░░░░░░░░░░░░   32.75 % 
+Markdown                 3 hrs 31 mins       ███████░░░░░░░░░░░░░░░░░░   26.40 % 
+Other                    1 hr 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+XML                      1 hr 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.37 % 
+PowerShell               49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
 
 🔥 Editors: 
-Codex Vscode             10 hrs 35 mins      ███████████████████░░░░░░   76.01 % 
-VS Code                  3 hrs 20 mins       ██████░░░░░░░░░░░░░░░░░░░   23.99 % 
+Codex Vscode             10 hrs 3 mins       ███████████████████░░░░░░   75.35 % 
+VS Code                  3 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   24.65 % 
 
 🐱‍💻 Projects: 
-dont_press               5 hrs 4 mins        █████████░░░░░░░░░░░░░░░░   36.50 % 
-sls2_mod_MCXPBar         4 hrs 29 mins       ████████░░░░░░░░░░░░░░░░░   32.23 % 
-MatQuery                 1 hr 58 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
-Codex-Remote-Access      1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
-Asteria_Backend          44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+sls2_mod_MCXPBar         5 hrs 7 mins        ██████████░░░░░░░░░░░░░░░   38.40 % 
+dont_press               5 hrs 4 mins        ██████████░░░░░░░░░░░░░░░   38.05 % 
+MatQuery                 2 hrs 38 mins       █████░░░░░░░░░░░░░░░░░░░░   19.72 % 
+Unknown Project          24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+mailflow                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.76 % 
 
 💻 Operating System: 
-Windows                  13 hrs 52 mins      █████████████████████████   99.61 % 
-Linux                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Windows                  13 hrs 21 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 12 hrs 14 mins (87.95%)
+⏱ AI Coding Time: 11 hrs 44 mins (87.84%)
 
-✍️ 9,988 lines written by AI, 794 lines written by hand (92.64% AI-written)
+✍️ 9,330 lines written by AI, 213 lines written by hand (97.77% AI-written)
 
-🔤 28,643,837 Input Tokens, 1,410,853 Output Tokens
+🔤 27,695,857 Input Tokens, 1,366,283 Output Tokens
 
-💵 $490.57 Estimated AI Cost This Week
+💵 $528.54 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 36 AI Prompts
+🧠 29 AI Sessions, 42 AI Prompts
 
-GPT                      10,165 lines        █████████████████████████   100.00 % 
+GPT                      9,492 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.64% of written lines came from AI
-📄 Detailed Prompter — average 688 characters per prompt
+🤖 AI-Driven — 97.77% of written lines came from AI
+📄 Detailed Prompter — average 711 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 7.87% of changed lines were hand-edited
+🚀 High AI Trust — 2.93% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -123,7 +122,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 09:12:03 UTC
+ Last Updated on 02/12/2026 15:55:49 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
