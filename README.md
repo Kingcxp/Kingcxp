@@ -17,7 +17,7 @@
 
 **Here are my GitHub stats: 👇**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C875%20hrs%2046%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C875%20hrs%2047%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-721%20hrs%2021%20mins-blue?style=flat)
 
@@ -62,47 +62,47 @@ Sunday                   762 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   6 hrs 44 mins       ████████░░░░░░░░░░░░░░░░░   31.66 % 
-C#                       4 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   19.31 % 
-Markdown                 3 hrs 28 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.35 % 
-Other                    1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
-XML                      1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+Python                   6 hrs 44 mins       ████████░░░░░░░░░░░░░░░░░   33.36 % 
+C#                       4 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
+Markdown                 3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.94 % 
+Other                    1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
+XML                      1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
 
 🔥 Editors: 
-VS Code                  12 hrs 11 mins      ██████████████░░░░░░░░░░░   57.25 % 
-Codex Vscode             9 hrs 6 mins        ███████████░░░░░░░░░░░░░░   42.75 % 
+VS Code                  11 hrs 6 mins       ██████████████░░░░░░░░░░░   54.96 % 
+Codex Vscode             9 hrs 6 mins        ███████████░░░░░░░░░░░░░░   45.04 % 
 
 🐱‍💻 Projects: 
-mailflow                 7 hrs 40 mins       █████████░░░░░░░░░░░░░░░░   36.08 % 
-dont_press               5 hrs               ██████░░░░░░░░░░░░░░░░░░░   23.49 % 
-sls2_mod_MCXPBar         4 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   22.64 % 
-MatQuery                 1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
-BoltBlitz                1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.11 % 
+mailflow                 7 hrs 40 mins       ██████████░░░░░░░░░░░░░░░   38.02 % 
+dont_press               5 hrs               ██████░░░░░░░░░░░░░░░░░░░   24.75 % 
+sls2_mod_MCXPBar         4 hrs 49 mins       ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
+BoltBlitz                1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
+MatQuery                 41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
 
 💻 Operating System: 
-Windows                  21 hrs 17 mins      █████████████████████████   100.00 % 
+Windows                  20 hrs 12 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 31 mins (87.0%)
+⏱ AI Coding Time: 17 hrs 26 mins (86.31%)
 
-✍️ 10,940 lines written by AI, 245 lines written by hand (97.81% AI-written)
+✍️ 10,646 lines written by AI, 245 lines written by hand (97.75% AI-written)
 
-🔤 39,411,734 Input Tokens, 1,909,918 Output Tokens
+🔤 35,604,062 Input Tokens, 1,786,142 Output Tokens
 
-💵 $800.66 Estimated AI Cost This Week
+💵 $731.84 Estimated AI Cost This Week
 
-🧠 17 AI Sessions, 52 AI Prompts
+🧠 12 AI Sessions, 52 AI Prompts
 
-GPT                      11,130 lines        █████████████████████████   100.00 % 
+GPT                      10,829 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.81% of written lines came from AI
+🤖 AI-Driven — 97.75% of written lines came from AI
 📝 Concise Prompter — average 449 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 3.01% of changed lines were hand-edited
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 3.1% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -122,7 +122,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 06/12/2026 01:25:26 UTC
+ Last Updated on 07/12/2026 01:41:13 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
