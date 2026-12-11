@@ -62,46 +62,45 @@ Sunday                   762 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   3 hrs 31 mins       ████████████████░░░░░░░░░   62.55 % 
-Other                    30 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-Java                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
-Groovy                   26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
-JavaScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Java                     28 mins             ███████░░░░░░░░░░░░░░░░░░   29.40 % 
+Groovy                   26 mins             ███████░░░░░░░░░░░░░░░░░░   26.75 % 
+JavaScript               10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
+YAML                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
+HTML                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 38 mins       █████████████████████████   100.00 % 
+VS Code                  1 hr 38 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-mailflow                 3 hrs 59 mins       ██████████████████░░░░░░░   70.74 % 
-BoltBlitz                1 hr 5 mins         █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
-Asteria_Design           28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
-MatQuery                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
-miniprogram_workdir      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+BoltBlitz                1 hr 5 mins         █████████████████░░░░░░░░   66.35 % 
+Asteria_Design           28 mins             ███████░░░░░░░░░░░░░░░░░░   29.03 % 
+MatQuery                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+miniprogram_workdir      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
 
 💻 Operating System: 
-Windows                  5 hrs 38 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 38 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 33 mins (80.75%)
+⏱ AI Coding Time: 33 mins (33.65%)
 
-✍️ 1,370 lines written by AI, 32 lines written by hand (97.72% AI-written)
+✍️ 975 lines written by AI, 32 lines written by hand (96.82% AI-written)
 
-🔤 4,255,400 Input Tokens, 310,046 Output Tokens
+🔤 1,556,654 Input Tokens, 108,131 Output Tokens
 
-💵 $126.24 Estimated AI Cost This Week
+💵 $33.33 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 9 AI Prompts
+🧠 2 AI Sessions, 3 AI Prompts
 
-GPT                      1,393 lines         █████████████████████████   100.00 % 
+GPT                      975 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 97.72% of written lines came from AI
-📝 Concise Prompter — average 245 characters per prompt
+🤖 AI-Driven — 96.82% of written lines came from AI
+📄 Detailed Prompter — average 659 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 4.06% of changed lines were hand-edited
+🚀 High AI Trust — 5.71% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -121,7 +120,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 08:42:23 UTC
+ Last Updated on 11/12/2026 09:58:36 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
