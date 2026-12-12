@@ -62,45 +62,22 @@ Sunday                   762 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Java                     28 mins             ███████░░░░░░░░░░░░░░░░░░   29.40 % 
-Groovy                   26 mins             ███████░░░░░░░░░░░░░░░░░░   26.75 % 
-JavaScript               10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
-YAML                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.17 % 
-HTML                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+Java                     1 min               █████████████████████████   100.00 % 
 
 🔥 Editors: 
-VS Code                  1 hr 38 mins        █████████████████████████   100.00 % 
+VS Code                  1 min               █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-BoltBlitz                1 hr 5 mins         █████████████████░░░░░░░░   66.35 % 
-Asteria_Design           28 mins             ███████░░░░░░░░░░░░░░░░░░   29.03 % 
-MatQuery                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
-miniprogram_workdir      2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.16 % 
+BoltBlitz                1 min               █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 38 mins        █████████████████████████   100.00 % 
+Windows                  1 min               █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 mins (33.65%)
-
-✍️ 975 lines written by AI, 32 lines written by hand (96.82% AI-written)
-
-🔤 1,556,654 Input Tokens, 108,131 Output Tokens
-
-💵 $33.33 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 3 AI Prompts
-
-GPT                      975 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 96.82% of written lines came from AI
-📄 Detailed Prompter — average 659 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 5.71% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -120,7 +97,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 09:58:36 UTC
+ Last Updated on 12/12/2026 10:24:17 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
