@@ -17,9 +17,9 @@
 
 **Here are my GitHub stats: 👇**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C875%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C877%20hrs%208%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-721%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-723%20hrs%2024%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -62,22 +62,49 @@ Sunday                   767 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Other                    11 hrs 8 mins       ██████████████████░░░░░░░   72.76 % 
+Python                   2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+Markdown                 1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
+Makefile                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
+JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Antigravity Desktop      7 hrs 54 mins       █████████████░░░░░░░░░░░░   51.58 % 
+Codex Vscode             6 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   40.49 % 
+VS Code                  1 hr 12 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.93 % 
 
 🐱‍💻 Projects: 
-No Activity Tracked This Week
+Unknown Project          6 hrs 54 mins       ███████████░░░░░░░░░░░░░░   45.06 % 
+MatQuery                 3 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   24.27 % 
+mailflow                 1 hr 56 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
+dont_press               1 hr 24 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+matquery_benchmark       1 hr 14 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Windows                  15 hrs 19 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 15 hrs (97.93%)
+
+✍️ 903 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 14,340,077 Input Tokens, 441,868 Output Tokens
+
+💵 $199.59 Estimated AI Cost This Week
+
+🧠 34 AI Sessions, 111 AI Prompts
+
+GPT                      908 lines           █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 424 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -97,7 +124,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 14/12/2026 08:52:37 UTC
+ Last Updated on 15/12/2026 14:54:48 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
