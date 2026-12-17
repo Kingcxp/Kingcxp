@@ -62,48 +62,46 @@ Sunday                   767 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 37 mins       █████████████████░░░░░░░░   68.63 % 
-Python                   1 hr 39 mins        █████░░░░░░░░░░░░░░░░░░░░   20.30 % 
-Makefile                 19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
-JSON                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
-Text                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+Other                    3 hrs 14 mins       ███████████████░░░░░░░░░░   60.03 % 
+Python                   39 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+Makefile                 25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
+TeX                      12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Text                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
 
 🔥 Editors: 
-Codex Vscode             5 hrs 36 mins       █████████████████░░░░░░░░   68.30 % 
-Antigravity Desktop      1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-VS Code                  1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.81 % 
+Codex Vscode             4 hrs 24 mins       ████████████████████░░░░░   81.48 % 
+VS Code                  1 hr                █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
 
 🐱‍💻 Projects: 
-MatQuery                 3 hrs 43 mins       ███████████░░░░░░░░░░░░░░   45.33 % 
-mailflow                 1 hr 44 mins        █████░░░░░░░░░░░░░░░░░░░░   21.33 % 
-Unknown Project          1 hr 23 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
-matquery_benchmark       1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
-exfil                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
+MatQuery                 2 hrs 56 mins       ██████████████░░░░░░░░░░░   54.56 % 
+matquery_benchmark       1 hr 8 mins         █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
+mailflow                 42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
+sls2_mod_MCXPBar         34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.56 % 
+exfil                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
 
 💻 Operating System: 
-Windows                  8 hrs 12 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 53 mins (96.14%)
+⏱ AI Coding Time: 5 hrs 1 min (92.94%)
 
-✍️ 415 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 343 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 10,683,642 Input Tokens, 361,638 Output Tokens
+🔤 12,599,532 Input Tokens, 410,554 Output Tokens
 
-💵 $144.64 Estimated AI Cost This Week
+💵 $155.25 Estimated AI Cost This Week
 
-🧠 31 AI Sessions, 49 AI Prompts
+🧠 26 AI Sessions, 36 AI Prompts
 
-GPT                      418 lines           █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      346 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 896 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📄 Detailed Prompter — average 897 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -124,7 +122,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 09:05:00 UTC
+ Last Updated on 17/12/2026 01:16:32 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
