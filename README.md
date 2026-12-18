@@ -17,9 +17,9 @@
 
 **Here are my GitHub stats: 👇**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C877%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C880%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-723%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-727%20hrs%2049%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -62,47 +62,47 @@ Sunday                   767 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 41 mins       ████████████░░░░░░░░░░░░░   47.12 % 
-TeX                      3 hrs 18 mins       ████████░░░░░░░░░░░░░░░░░   33.15 % 
-Python                   39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-Makefile                 25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
-Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+Other                    5 hrs 50 mins       ████████████░░░░░░░░░░░░░   46.38 % 
+TeX                      4 hrs 47 mins       ██████████░░░░░░░░░░░░░░░   38.00 % 
+Python                   39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
+Makefile                 25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
+Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 
 🔥 Editors: 
-Codex Vscode             4 hrs 24 mins       ███████████░░░░░░░░░░░░░░   44.14 % 
-VS Code                  4 hrs 22 mins       ███████████░░░░░░░░░░░░░░   43.92 % 
-Antigravity Desktop      1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
+VS Code                  5 hrs 14 mins       ██████████░░░░░░░░░░░░░░░   41.63 % 
+Codex Vscode             4 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   32.78 % 
+Antigravity Desktop      3 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
 
 🐱‍💻 Projects: 
-MatQuery                 7 hrs 31 mins       ███████████████████░░░░░░   75.39 % 
-matquery_benchmark       1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.38 % 
-mailflow                 42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.12 % 
-sls2_mod_MCXPBar         34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
-exfil                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+MatQuery                 10 hrs 8 mins       ████████████████████░░░░░   80.52 % 
+matquery_benchmark       1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
+mailflow                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
+sls2_mod_MCXPBar         34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+exfil                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 💻 Operating System: 
-Windows                  9 hrs 58 mins       █████████████████████████   100.00 % 
+Windows                  12 hrs 36 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 16 mins (93.06%)
+⏱ AI Coding Time: 11 hrs 32 mins (91.6%)
 
 ✍️ 343 lines written by AI, 5 lines written by hand (98.56% AI-written)
 
-🔤 12,599,532 Input Tokens, 410,554 Output Tokens
+🔤 12,484,793 Input Tokens, 381,787 Output Tokens
 
-💵 $155.25 Estimated AI Cost This Week
+💵 $151.77 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 90 AI Prompts
+🧠 27 AI Sessions, 120 AI Prompts
 
 GPT                      346 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 98.56% of written lines came from AI
-📝 Concise Prompter — average 403 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 311 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 3.62% of changed lines were hand-edited
 ```
 
@@ -123,7 +123,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 23:19:34 UTC
+ Last Updated on 18/12/2026 23:18:39 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
