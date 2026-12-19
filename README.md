@@ -17,9 +17,9 @@
 
 **Here are my GitHub stats: 👇**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C880%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C882%20hrs%207%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-727%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-730%20hrs%2021%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -62,48 +62,48 @@ Sunday                   767 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 50 mins       ████████████░░░░░░░░░░░░░   46.38 % 
-TeX                      4 hrs 47 mins       ██████████░░░░░░░░░░░░░░░   38.00 % 
-Python                   39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.18 % 
-Makefile                 25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+TeX                      4 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   38.85 % 
+Other                    3 hrs 47 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
+Markdown                 2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
+Python                   39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 14 mins       ██████████░░░░░░░░░░░░░░░   41.63 % 
-Codex Vscode             4 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   32.78 % 
-Antigravity Desktop      3 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
+VS Code                  7 hrs 33 mins       ███████████████░░░░░░░░░░   59.83 % 
+Antigravity Desktop      3 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   27.11 % 
+Codex Vscode             1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
 
 🐱‍💻 Projects: 
-MatQuery                 10 hrs 8 mins       ████████████████████░░░░░   80.52 % 
-matquery_benchmark       1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
-mailflow                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-sls2_mod_MCXPBar         34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+MatQuery                 11 hrs 18 mins      ██████████████████████░░░   89.55 % 
+mailflow                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+sls2_mod_MCXPBar         34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
 exfil                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+dont_press               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Windows                  12 hrs 36 mins      █████████████████████████   100.00 % 
+Windows                  12 hrs 37 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 32 mins (91.6%)
+⏱ AI Coding Time: 11 hrs 3 mins (87.56%)
 
-✍️ 343 lines written by AI, 5 lines written by hand (98.56% AI-written)
+✍️ 327 lines written by AI, 28 lines written by hand (92.11% AI-written)
 
-🔤 12,484,793 Input Tokens, 381,787 Output Tokens
+🔤 9,138,257 Input Tokens, 268,796 Output Tokens
 
-💵 $151.77 Estimated AI Cost This Week
+💵 $111.58 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 120 AI Prompts
+🧠 15 AI Sessions, 166 AI Prompts
 
-GPT                      346 lines           █████████████████████████   100.00 % 
+GPT                      330 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.56% of written lines came from AI
-📝 Concise Prompter — average 311 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 3.62% of changed lines were hand-edited
+🤖 AI-Driven — 92.11% of written lines came from AI
+📝 Concise Prompter — average 122 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
+🚀 High AI Trust — 21.8% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -123,7 +123,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 23:18:39 UTC
+ Last Updated on 19/12/2026 22:43:53 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
