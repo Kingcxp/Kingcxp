@@ -17,9 +17,9 @@
 
 **Here are my GitHub stats: 👇**
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C882%20hrs%207%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C884%20hrs%2031%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-730%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-732%20hrs%2023%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -62,48 +62,48 @@ Sunday                   767 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TeX                      4 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   38.85 % 
-Other                    3 hrs 47 mins       ████████░░░░░░░░░░░░░░░░░   30.07 % 
-Markdown                 2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   19.02 % 
-Python                   39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
-Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
+Other                    6 hrs 14 mins       ██████████░░░░░░░░░░░░░░░   41.01 % 
+TeX                      6 hrs 1 min         ██████████░░░░░░░░░░░░░░░   39.55 % 
+Markdown                 2 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.12 % 
+Text                     11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 33 mins       ███████████████░░░░░░░░░░   59.83 % 
-Antigravity Desktop      3 hrs 25 mins       ███████░░░░░░░░░░░░░░░░░░   27.11 % 
-Codex Vscode             1 hr 38 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
+VS Code                  9 hrs 56 mins       ████████████████░░░░░░░░░   65.32 % 
+Antigravity Desktop      4 hrs 11 mins       ███████░░░░░░░░░░░░░░░░░░   27.49 % 
+Codex Vscode             1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
 
 🐱‍💻 Projects: 
-MatQuery                 11 hrs 18 mins      ██████████████████████░░░   89.55 % 
-mailflow                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
-sls2_mod_MCXPBar         34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
-exfil                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
-dont_press               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+MatQuery                 12 hrs 23 mins      ████████████████████░░░░░   81.45 % 
+MatQuery_Draft           1 hr 30 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+matquery_benchmark       1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
+sls2_mod_MCXPBar         11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 💻 Operating System: 
-Windows                  12 hrs 37 mins      █████████████████████████   100.00 % 
+Windows                  15 hrs 13 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 3 mins (87.56%)
+⏱ AI Coding Time: 13 hrs 26 mins (88.34%)
 
-✍️ 327 lines written by AI, 28 lines written by hand (92.11% AI-written)
+✍️ 0 lines written by AI, 62 lines written by hand (0.0% AI-written)
 
-🔤 9,138,257 Input Tokens, 268,796 Output Tokens
+🔤 7,033,513 Input Tokens, 505,894 Output Tokens
 
-💵 $111.58 Estimated AI Cost This Week
+💵 $86.64 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 166 AI Prompts
+🧠 27 AI Sessions, 227 AI Prompts
 
-GPT                      330 lines           █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 92.11% of written lines came from AI
-📝 Concise Prompter — average 122 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 21.8% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 83 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -123,7 +123,7 @@ C#                       1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/Kingcxp/Kingcxp/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 22:43:53 UTC
+ Last Updated on 20/12/2026 23:01:32 UTC
 <!--END_SECTION:waka-->
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=Kingcxp&show_icons=true&count_private=true&theme=aura&hide_border=true&icon_color=FF4500&text_color=76EE00)](https://github.com/anuraghazra/github-readme-stats)    
